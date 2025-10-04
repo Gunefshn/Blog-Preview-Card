@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  background-color: #f4d04e;
+  font-family: "Figtree", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background-color: #ffffff;
+  border: 1px solid black;
+  box-shadow: 8px 8px 0px #000000;
+  width: 384px;
+  height: 522px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.content .label {
+  background-color: #f4d04e;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 150%;
+  display: inline-block;
+   align-self: flex-start;
+}
+.content .date {
+  color: #111111;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 150%;
+}
+.content h1{
+  color: #111111;
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 150%;
+  cursor: pointer;
+}
+.content h1:hover{
+  color: #F4D04E;
+}
+.content p{
+  color: #7F7F7F;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+}
+.avatar{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.avatar span{
+  color: #111111;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 150%;
+}
+/* Mobile (375px ve altı) */
+@media (max-width: 375px) {
+    body{
+      padding: 126px 24px;
+    }
+}
